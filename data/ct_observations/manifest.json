@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:22:15.908140+00:00",
+  "updated_at": "2026-11-29T00:46:08.377552+00:00",
   "daily_files": {
     "2026-08-22.jsonl": {
       "sha256": "21b55a871c971cd6b4b2639d0da612d95088052a9dd7388dbaff2c08f3896847",
@@ -495,7 +495,12 @@
       "sha256": "3a09c7868c9720757e62321603bae93329cbb9a910ade7524b4af7ca00f69f11",
       "entry_count": 14,
       "size_bytes": 5800
+    },
+    "2026-11-29.jsonl": {
+      "sha256": "8607e6c15d110fb0b82e5192d86af370d18e19853604ee773a09685686502248",
+      "entry_count": 13,
+      "size_bytes": 5439
     }
   },
-  "total_observations": 2446
+  "total_observations": 2459
 }
